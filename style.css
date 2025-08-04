@@ -1,0 +1,41 @@
+fieldset{
+    text-align: center;
+    padding: 20px;
+    background-image: url(https://upload.wikimedia.org/wikipedia/commons/f/fb/AR_Addison_logo.png);
+    background-position: center;
+    background-repeat: no-repeat ;
+    border-radius: 50px;
+border: 2px solid rgb(0, 60, 255);
+color: rgb(0, 60, 255);
+
+}
+
+label {
+    display: inline-block;
+    width: 180px;
+    margin-bottom: 10px;
+    vertical-align: top;
+}
+
+input {
+    width: 250px;
+    height: 25px;
+    padding: 5px;
+    margin-bottom: 10px;
+    border: 1px solid;
+    border-radius: 4px;
+    background-color:#fffb0050;
+}
+
+h1 {
+    text-align: center;
+    color: rgb(0, 4, 255);
+        -webkit-text-stroke-width: 1px;
+        -webkit-text-stroke-color: rgb(17, 0, 255);
+        color: rgb(255, 251, 0); 
+      
+}
+
+body {
+    background-color: rgba(255, 238, 0, 0.363);
+}
